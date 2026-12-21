@@ -55,7 +55,7 @@ nbconvert==7.17.2
 nbformat==5.10.4
 nest-asyncio==1.6.0
 notebook==7.6.5
-numba==0.63.1
+numba==0.68.1
 numpy==2.5.2
 oauthlib==4.0.1
 opt-einsum==3.4.0
